@@ -1,0 +1,132 @@
+boxrun: gpu mode: no virtual-memory cap (ulimit -v skipped — ROCm needs large reserved VA space)
+'Wyrd.Bridge.bridge_promote_preserves_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wyrd.Bridge.bridge_promote_signal_in_cth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wyrd.Bridge.bridge_promote_signal_not_in_contextus' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wyrd.Bridge.bridge_promote_exactly_one_side' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wyrd.CTH.log_monotone_on_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wyrd.CTH.cth_measurement_evidence_monotonic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wyrd.CTH.cth_proof_entropy_equal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wyrd.CTH.cth_zero_error_zero_entropy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wyrd.Capability.sandwich_preservation_associative' does not depend on any axioms
+'Wyrd.Capability.sandwich_mul' depends on axioms: [propext]
+'Wyrd.Capability.capability_grants_safe_access' depends on axioms: [propext, Quot.sound]
+'Wyrd.Capability.no_capability_means_no_synthesis' does not depend on any axioms
+'Wyrd.Capability.wider_capability_subsumes_narrower' does not depend on any axioms
+'Wyrd.Capability.hammer_capability_model' depends on axioms: [propext, Quot.sound]
+'Wyrd.Cart.session_scoped_valid_in_all_carts' does not depend on any axioms
+'Wyrd.Cart.capability_invariant_under_cart_switch' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wyrd.Cart.capability_invariant_under_cart_switch_chain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wyrd.CayleyDickson.ext' does not depend on any axioms
+'Wyrd.CayleyDickson.sub_self_of_inner' depends on axioms: [propext]
+'Wyrd.associator_octonion_witness' depends on axioms: [propext, Quot.sound]
+'Wyrd.alternator_sedenion_witness_exists' does not depend on any axioms
+'Wyrd.ComputeManifest.manifest_load_atomic' does not depend on any axioms
+'Wyrd.ComputeManifest.load_branches_disjoint' does not depend on any axioms
+'Wyrd.ComputeManifest.load_deterministic' does not depend on any axioms
+'Wyrd.ComputeManifest.load_validated_iff_valid' depends on axioms: [propext]
+'Wyrd.ComputeManifest.load_rejected_iff_invalid' depends on axioms: [propext]
+'Wyrd.Constitutional.self_modification_requires_approval' depends on axioms: [propext]
+'Wyrd.Constitutional.judge_veto_blocks_self_modification' depends on axioms: [propext]
+'Wyrd.Constitutional.empty_judge_collective_approves' depends on axioms: [propext]
+'Wyrd.CycleCounterCrossPhase.cycle_counter_monotonic_per_phase' does not depend on any axioms
+'Wyrd.CycleCounterCrossPhase.mode_a_crawl' does not depend on any axioms
+'Wyrd.CycleCounterCrossPhase.mode_a_toddle' does not depend on any axioms
+'Wyrd.CycleCounterCrossPhase.mode_a_walk' does not depend on any axioms
+'Wyrd.CycleCounterCrossPhase.mode_a_runInitial' does not depend on any axioms
+'Wyrd.CycleCounterCrossPhase.mode_a_runMature' does not depend on any axioms
+'Wyrd.no_surjection_comm_to_noncomm' does not depend on any axioms
+'Wyrd.no_surjection_assoc_to_nonassoc' does not depend on any axioms
+'Wyrd.no_surjection_alt_to_nonalt' does not depend on any axioms
+'Wyrd.commutator_eq_zero_of_comm' depends on axioms: [propext]
+'Wyrd.associator_eq_zero_of_assoc' does not depend on any axioms
+'Wyrd.alternator_eq_zero_of_alt' depends on axioms: [propext]
+'Wyrd.commutator_quaternion_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wyrd.no_surjection_complex_to_quaternion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wyrd.octonion_sub_self' depends on axioms: [propext, Quot.sound]
+'Wyrd.sedenion_sub_self' depends on axioms: [propext, Quot.sound]
+'Wyrd.octonion_assoc_witness_explicit' depends on axioms: [propext, Quot.sound]
+'Wyrd.no_surjection_quaternion_to_octonion' depends on axioms: [propext, Quot.sound]
+'Wyrd.sedenion_alt_witness_explicit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wyrd.no_surjection_octonion_to_sedenion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wyrd.HamiltonProduct.hamilton_product_formula' depends on axioms: [propext, Quot.sound]
+'Wyrd.HolographicHypergraph.tripleToPairs_consistent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wyrd.HolographicHypergraph.theorem2_irreducibility' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wyrd.HolographicHypergraph.tripleToPairs_image' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wyrd.HolographicHypergraph.tripleToPairs_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wyrd.HolographicHypergraph.tripleToPairs_inj_not_surj' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wyrd.HolographicHypergraphHigherArity.nToAllPairs_consistent' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Wyrd.HolographicHypergraphHigherArity.AllPairs.diag_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wyrd.HolographicHypergraphHigherArity.AllPairs.antisym' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wyrd.HolographicHypergraphHigherArity.theorem2_irreducibility_n_arity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Wyrd.HolographicHypergraphHigherArity.nToAllPairs_image' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wyrd.HolographicHypergraphQuaternion.tripleToPairsH_consistent' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Wyrd.HolographicHypergraphQuaternion.theorem2_irreducibility_quaternion' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Wyrd.HolographicHypergraphQuaternion.tripleToPairsH_image' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wyrd.HolographicHypergraphQuaternion.tripleToPairsH_injective' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Wyrd.HolographicHypergraphQuaternion.tripleToPairsH_inj_not_surj' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Wyrd.Hypergraph.not_incident_of_not_in_edge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wyrd.Hypergraph.hyperedge_preserves_incident_edges' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wyrd.Hypergraph.invariant_under_nonincident_addition' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wyrd.Hypergraph.hyperedge_preserves_incoming_edges' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wyrd.Hypergraph.hyperedge_preserves_outgoing_edges' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wyrd.JudgeCollective.aggregate_comm' depends on axioms: [propext]
+'Wyrd.JudgeCollective.aggregate_assoc' depends on axioms: [propext]
+'Wyrd.JudgeCollective.aggregate_approve_left' depends on axioms: [propext]
+'Wyrd.JudgeCollective.aggregate_approve_right' depends on axioms: [propext]
+'Wyrd.JudgeCollective.aggregate_veto_left' depends on axioms: [propext]
+'Wyrd.JudgeCollective.aggregate_veto_right' depends on axioms: [propext]
+'Wyrd.JudgeCollective.aggregate_left_comm' depends on axioms: [propext]
+'Wyrd.JudgeCollective.judge_collective_deterministic' depends on axioms: [propext]
+'Wyrd.JudgeCollective.judge_collective_perm_invariant' depends on axioms: [propext]
+'Wyrd.JudgeCollective.judge_collective_empty' depends on axioms: [propext]
+'Wyrd.JudgeCollective.judge_collective_singleton' depends on axioms: [propext]
+'Wyrd.JudgeCollective.judge_collective_veto_propagates' depends on axioms: [propext]
+'Wyrd.NaryMI.synergyTerm_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wyrd.NaryMI.nary_mi_bonus_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wyrd.NaryMI.nary_mi_bonus_zero_at_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wyrd.NoiseBound.RoundingModel.mul_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wyrd.NoiseBound.RoundingModel.sub_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wyrd.NoiseBound.RoundingModel.fl_magnitude_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wyrd.NoiseBound.abs_error_one_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wyrd.NoiseBound.abs_error_two_muls' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wyrd.NoiseBound.fp32_noise_unit_magnitude' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wyrd.NoiseBound.fp32_noise_decimal_magnitude' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wyrd.NoiseBound.associator_noise_bound_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wyrd.NoiseBound.associator_noise_bound_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wyrd.NoiseBound.threshold_separation_bounds_noise' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wyrd.NoiseBound.threshold_separation_strict' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wyrd.NoiseBound.noise_below_threshold' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wyrd.OctonionAlternative.quat_norm_is_real' depends on axioms: [propext]
+'Wyrd.OctonionAlternative.quat_real_part_is_real' depends on axioms: [propext]
+'Wyrd.OctonionAlternative.alternator_l_vanishes' depends on axioms: [propext, Quot.sound]
+'Wyrd.OctonionAlternative.alternator_r_vanishes' depends on axioms: [propext, Quot.sound]
+'Wyrd.OctonionAlternative.octonion_alternative' depends on axioms: [propext, Quot.sound]
+'Wyrd.Projection.kernel_supervisor_safe' depends on axioms: [propext, Quot.sound]
+'Wyrd.ScopeLoader.scope_loader_atomic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wyrd.ScopeLoader.scope_loader_count_preservation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wyrd.ScopeLoader.scope_loader_edge_count_preservation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wyrd.ScopeLoader.scope_loader_rejection_preserves_state' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wyrd.alternator_sedenion_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wyrd.TierImmunity.immune_not_in_effective_removal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wyrd.TierImmunity.eviction_immune_blind' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wyrd.TierImmunity.tier_immune_node_preserves_eviction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wyrd.TierImmunity.tier_immune_preserved_under_eviction_sequence' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Wyrd.TierImmunity.invariant_under_eviction_on_immune' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wyrd.Transaction.resolve_observable' depends on axioms: [propext]
+'Wyrd.Transaction.cart_switch_atomic' depends on axioms: [propext, Quot.sound]
+'Wyrd.Transaction.cart_switch_preserves_count' depends on axioms: [propext]
+'Wyrd.Transaction.cart_switch_preserves_ids' depends on axioms: [propext, Quot.sound]
